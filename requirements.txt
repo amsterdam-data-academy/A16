@@ -3,3 +3,6 @@ torchvision
 numpy
 matplotlib
 scikit-learn
+transformers
+datasets
+accelerate

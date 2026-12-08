@@ -14,10 +14,12 @@ Notebooks and datasets for the **A16 Deep Learning with Python** course of Amste
 | --- | --- | --- |
 | Module 1 | [1.1-simple-neural-network-iris](module-1/1.1-simple-neural-network-iris.ipynb) | [Open in Colab](https://colab.research.google.com/github/amsterdam-data-academy/A16/blob/main/module-1/1.1-simple-neural-network-iris.ipynb) |
 | Module 1 | [1.2-fashion-mnist-tutorial](module-1/1.2-fashion-mnist-tutorial.ipynb) | [Open in Colab](https://colab.research.google.com/github/amsterdam-data-academy/A16/blob/main/module-1/1.2-fashion-mnist-tutorial.ipynb) |
+| Module 2 | [2.1-convolutional-neural-networks](module-2/2.1-convolutional-neural-networks.ipynb) | [Open in Colab](https://colab.research.google.com/github/amsterdam-data-academy/A16/blob/main/module-2/2.1-convolutional-neural-networks.ipynb) |
+| Module 4 | [4.1-transformers-and-llms](module-4/4.1-transformers-and-llms.ipynb) | [Open in Colab](https://colab.research.google.com/github/amsterdam-data-academy/A16/blob/main/module-4/4.1-transformers-and-llms.ipynb) |
 
 ## Data
 
-The notebooks download their datasets themselves (scikit-learn and torchvision), so there is nothing to download or upload.
+The notebooks download their datasets and pretrained models themselves (scikit-learn, torchvision and the [Hugging Face Hub](https://huggingface.co)), so there is nothing to download or upload.
 
 ## GPU
 
